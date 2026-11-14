@@ -110,7 +110,7 @@ main p { text-wrap: pretty; }
 .film-figure { margin: 0 0 clamp(3rem,8vw,6rem); }
 .film-scene { position: relative; width: 100vw; left: 50%; margin-left: -50vw; }
 .film-frame { width: 100%; aspect-ratio: 16/9; max-height: 74svh; position: relative; overflow: hidden; background: var(--line); }
-.film-frame img { display: block; width: 100%; object-fit: cover; object-position: 60% 52%; filter: saturate(.76); }
+.film-frame img { display: block; width: 100%; object-fit: cover; object-position: 52% 34%; filter: saturate(.76); }
 .film-caption { width: min(1120px, calc(100% - 96px)); margin-inline: auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 2rem; padding-block: 1.1rem; border-bottom: 1px solid var(--line); font-size: 1rem; letter-spacing: .12em; }
 .film-caption .font-en { font-size: 1.3rem; letter-spacing: .16em; }
 .film-copy-grid { display: grid; grid-template-columns: 240px minmax(0,1fr); gap: clamp(3rem, 8vw, 8rem); }
@@ -299,7 +299,7 @@ footer { border-top: 1px solid var(--line); }
   .author-name { font-size: 1.3rem; margin: .5rem 0; }
   .message-author .text-link { justify-self: start; line-height: 1.7; }
   .film-frame { aspect-ratio: 4/3; max-height: none; }
-  .film-frame img { object-position: 64% 50%; }
+  .film-frame img { object-position: 52% 40%; }
   .film-caption { width: calc(100% - 44px); display: block; letter-spacing: .05em; }
   .film-caption span { display: block; }
   .film-copy-grid { grid-template-columns: 1fr; gap: 2.5rem; }
@@ -460,8 +460,9 @@ html:is(.motion-ready, .motion-boot) .film-dusk { height: 340vh; }
 html:is(.motion-ready, .motion-boot) .film-dusk-stage { position: sticky; top: 0; height: 100vh; overflow: hidden; display: block; }
 html:is(.motion-ready, .motion-boot) .film-dusk .film-figure { position: absolute; inset: 0; margin: 0; --t: 22%; --r: 18%; --b: 22%; --l: 18%; }
 html:is(.motion-ready, .motion-boot) .film-frame { position: absolute; inset: 0; width: auto; aspect-ratio: auto; max-height: none; background: transparent; clip-path: inset(var(--t) var(--r) var(--b) var(--l)); }
-html:is(.motion-ready, .motion-boot) .film-frame > img { top: 0; height: 100%; object-position: 55% 50%; transform-origin: 50% 46%; filter: saturate(.85); }
-html:is(.motion-ready, .motion-boot) .film-frame > img.film-screen-img { display: block; top: var(--screen-t, 15%); left: var(--screen-l, 14%); width: calc(100% - var(--screen-l, 14%) - var(--screen-r, 14%)); height: calc(100% - var(--screen-t, 15%) - var(--screen-b, 29%)); object-fit: cover; object-position: 62% 54%; transform: none; opacity: 0; }
+/* 映画の写真（雲間の夕陽と飛行機、2026-11-15差し替え）：太陽と飛行機が画面の中心に来るように切り抜く */
+html:is(.motion-ready, .motion-boot) .film-frame > img { top: 0; height: 100%; object-position: 52% 40%; transform-origin: 52% 38%; filter: saturate(.85); }
+html:is(.motion-ready, .motion-boot) .film-frame > img.film-screen-img { display: block; top: var(--screen-t, 15%); left: var(--screen-l, 14%); width: calc(100% - var(--screen-l, 14%) - var(--screen-r, 14%)); height: calc(100% - var(--screen-t, 15%) - var(--screen-b, 29%)); object-fit: cover; object-position: 52% 30%; transform: none; opacity: 0; }
 html:is(.motion-ready, .motion-boot) .film-flare { display: block; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 52% 44%, rgba(255,214,150,.5), rgba(255,190,120,0) 28%); mix-blend-mode: screen; opacity: 0; }
 html:is(.motion-ready, .motion-boot) .film-nightfall { display: block; position: absolute; inset: -2% 0 auto; height: 104%; background: linear-gradient(180deg, rgba(33,30,25,.96) 0%, rgba(33,30,25,.78) 46%, rgba(33,30,25,0) 100%); }
 html:is(.motion-ready, .motion-boot) .film-dim { display: block; position: absolute; inset: 0; background: #14110D; opacity: 0; }
@@ -472,7 +473,7 @@ html:is(.motion-ready, .motion-boot) .film-ghost { display: block; top: auto; bo
 html:is(.motion-ready, .motion-boot) .film-head { position: absolute; left: 0; right: 0; bottom: 6%; z-index: 2; width: auto; margin: 0; padding-inline: 22px; text-align: center; }
 html:is(.motion-ready, .motion-boot) .film-head .sec-line { margin-inline: auto; transform-origin: center; }
 html.motion-boot .film-head { visibility: hidden; }
-@media (max-aspect-ratio: 9/10) { html:is(.motion-ready, .motion-boot) .film-frame > img { object-position: 82% 50%; } }
+@media (max-aspect-ratio: 9/10) { html:is(.motion-ready, .motion-boot) .film-frame > img { object-position: 54% 45%; } }
 
 /* 問い：映写機の光の中で、字幕のように一つずつ */
 html:is(.motion-ready, .motion-boot) .film-questions { height: 460vh; width: auto; margin: 0; padding: 0; }
